@@ -226,7 +226,7 @@ terraform destroy
 
 ---
 
-## Question 2: Create a VPC Using Terraform
+## Question 2: Create a VPC Using Terraform (Not Important)
 
 **Interviewer Question:**
 
@@ -345,37 +345,17 @@ provider "aws" {
   region = "us-east-1"
 }
 
-resource "random_id" "suffix" {
-  byte_length = 4
-}
+
 
 resource "aws_s3_bucket" "demo" {
-  bucket = "devops-interview-${random_id.suffix.hex}"
+  bucket = "devops-interview-123iine3"
 
   tags = {
     Name = "DevOps-Interview-Bucket"
   }
 }
 
-resource "aws_s3_bucket_versioning" "versioning" {
-  bucket = aws_s3_bucket.demo.id
 
-  versioning_configuration {
-    status = "Enabled"
-  }
-}
-
-resource "aws_s3_bucket_public_access_block" "public_block" {
-  bucket = aws_s3_bucket.demo.id
-
-  block_public_acls       = true
-  block_public_policy     = true
-  ignore_public_acls      = true
-  restrict_public_buckets = true
-}
-
-output "bucket_name" {
-  value = aws_s3_bucket.demo.bucket
 }
 ```
 
