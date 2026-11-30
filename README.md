@@ -430,19 +430,8 @@ node-app/
 File: `app.js`
 
 ```javascript
-const http = require("http");
+no need to write  code
 
-const server = http.createServer((req, res) => {
-    res.writeHead(200, {
-        "Content-Type": "text/plain"
-    });
-
-    res.end("Welcome to Node.js Docker Application!");
-});
-
-server.listen(3000, "0.0.0.0", () => {
-    console.log("Server running on port 3000");
-});
 ```
 
 File: `package.json`
@@ -542,24 +531,7 @@ python-app/
 File: `app.py`
 
 ```python
-from http.server import BaseHTTPRequestHandler, HTTPServer
-
-class MyHandler(BaseHTTPRequestHandler):
-
-    def do_GET(self):
-        self.send_response(200)
-        self.send_header("Content-type", "text/plain")
-        self.end_headers()
-
-        self.wfile.write(
-            b"Welcome to Python Docker Application!"
-        )
-
-server = HTTPServer(("0.0.0.0", 5000), MyHandler)
-
-print("Python server running on port 5000")
-
-server.serve_forever()
+no need to write python code
 ```
 
 File: `Dockerfile`
@@ -796,42 +768,6 @@ Workflow Completed Successfully
 
 ---
 
-# 6. Final Interview Practice – Answerable Playbook
 
-Try writing the following code without looking at the solutions.
 
-| No. | Interview Question | Expected Time |
-|---|---|---:|
-| 1 | Write a Kubernetes Pod manifest using Nginx. | 5 min |
-| 2 | Write a Kubernetes Deployment with 3 replicas. | 7 min |
-| 3 | Create an EC2 instance using Terraform. | 10 min |
-| 4 | Create a VPC with a public subnet using Terraform. | 10 min |
-| 5 | Create an S3 bucket using Terraform. | 7 min |
-| 6 | Write a Node.js Dockerfile. | 7 min |
-| 7 | Write a Python Dockerfile. | 7 min |
-| 8 | Write a Jenkins Build-Test-Deploy pipeline. | 7 min |
-| 9 | Write a GitHub Actions Build-Test-Deploy workflow. | 7 min |
 
-**Total Practice Time: 67 Minutes**
-
-## Quick Revision – What Should You Remember?
-
-| Technology | Important syntax to remember |
-|---|---|
-| Kubernetes | `apiVersion`, `kind`, `metadata`, `spec`, `containers` |
-| Terraform | `provider`, `resource`, `data`, `variable`, `output` |
-| Docker | `FROM`, `WORKDIR`, `COPY`, `RUN`, `EXPOSE`, `CMD` |
-| Jenkins | `pipeline`, `agent`, `stages`, `stage`, `steps`, `post` |
-| GitHub Actions | `name`, `on`, `jobs`, `runs-on`, `steps`, `run` |
-
-## Interview Preparation Tip
-
-Don't just memorize the code.
-
-Practice writing every example from scratch, explain each important line, and understand how to validate the result.
-
-**A DevOps Engineer should be able to write the code, execute it, verify the output, and troubleshoot failures.**
-
----
-
-**End of DevOps Interview Coding Practice README**
