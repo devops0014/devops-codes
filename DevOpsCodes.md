@@ -1,9 +1,8 @@
 # 🚀 DevOps Coding Question – By DevopsbyRaham
 
-**Technologies:** Kubernetes | Terraform | Docker | Jenkins | GitHub Actions
+**Tools:** Kubernetes | Terraform | Docker | Jenkins | GitHub Actions
 
-**Level:** Beginner to Intermediate  
-**Target Audience:** DevOps Engineers (0–5 Years Experience)
+
 
 ---
 
